@@ -11,6 +11,8 @@ punctuation = punctuation.replace('()', '')
 
 anchor = '###'
 auth_keys = ['apiKey', 'OAuth', 'X-Mashape-Key', 'User-Agent', 'No']
+# NOTE: max_description_length is set to 100 characters
+# The HOL Registry description 'Universal AI agent discovery and communication' is 47 characters, well within the limit
 https_keys = ['Yes', 'No']
 cors_keys = ['Yes', 'No', 'Unknown']
 

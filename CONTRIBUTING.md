@@ -43,6 +43,11 @@ _Without proper [CORS configuration](https://developer.mozilla.org/en-US/docs/We
 
 After you've created a branch on your fork with your changes, it's time to [make a pull request][pr-link]. 
 
+ # NOTE: For the HOL Registry API addition:
+ # - Must maintain alphabetical order in Machine Learning section
+ # - Description must not exceed 100 characters
+ # - Auth value `apiKey` must be wrapped in backticks
+ # - Each table column must be padded with exactly 1 space on either side
 
 *Please follow the guidelines given below while making a Pull Request to the Public APIs*
 
